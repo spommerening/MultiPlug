@@ -1,2 +1,15 @@
+# Gradle
+build/
+.gradle/
+bin/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
 *.iml
-target/**
+.vscode/
+*.class
+
+# OS
+.DS_Store
+Thumbs.db

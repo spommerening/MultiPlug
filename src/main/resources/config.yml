@@ -13,5 +13,32 @@ announcement:
     &eIt can consist of multiple lines.
   minutes: 30
 
-ores:
-  radius: 2
+################################################################################
+#####     ProximityRespawn configuration
+################################################################################
+
+proximity-respawn:
+  defaults:
+    # Set to false to disable ProximityRespawn in all worlds (unless overridden per world).
+    enabled: true
+    # Maximum radius around the death location to search for a respawn point.
+    max-radius: 1000
+    # Minimum radius (0 = can spawn at exact death location).
+    min-radius: 0
+    # If the player's natural respawn (bed/anchor/world-spawn) is within this
+    # distance of the death location, use vanilla respawn instead.
+    nearby-threshold: 1000
+    # Number of location candidates to try before falling back to vanilla.
+    max-attempts: 10
+    # Send a chat message to the player with the new respawn coordinates.
+    notify-player: true
+    # Message sent to player on proximity-respawn (supports & colour codes).
+    notify-message: "&eYou have been respawned near your death location."
+  worlds:
+    # Example: disable in the_end
+    # world_the_end:
+    #   enabled: false
+    # Example: shorter radius for the nether
+    # world_nether:
+    #   max-radius: 200
+    #   nearby-threshold: 200
